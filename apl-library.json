@@ -1,0 +1,20 @@
+{
+  "name": "noise",
+  "package": "noise",
+  "version": "1.0.0",
+  "title": "مكتبة noise للغة APL",
+  "description": "مكتبة noise للغة APL. كلمات عربية للغة APL تلف حزمة noise.",
+  "entry": "noise_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "noise"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "noise"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-noise"
+}
